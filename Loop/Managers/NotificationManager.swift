@@ -156,8 +156,8 @@ extension NotificationManager {
             content: notification,
             trigger: nil
         )
-
-        UNUserNotificationCenter.current().add(request)
+        // BDW - Commenting this line to suppress notification from appearing on Looper's phone
+        //UNUserNotificationCenter.current().add(request)
     }
     
     static func sendRemoteBolusFailureNotification(for error: Error, amountInUnits: Double) {
@@ -176,8 +176,8 @@ extension NotificationManager {
             content: notification,
             trigger: nil
         )
-
-        UNUserNotificationCenter.current().add(request)
+        // BDW - Commenting this line to suppress notification from appearing on Looper's phone
+        //UNUserNotificationCenter.current().add(request)
     }
     
     static func sendRemoteCarbEntryNotification(amountInGrams: Double) {
@@ -197,7 +197,8 @@ extension NotificationManager {
             trigger: nil
         )
 
-        UNUserNotificationCenter.current().add(request)
+        // BDW - Commenting this line to suppress notification from appearing on Looper's phone
+        //UNUserNotificationCenter.current().add(request)
     }
     
     static func sendRemoteCarbEntryFailureNotification(for error: Error, amountInGrams: Double) {
@@ -217,7 +218,8 @@ extension NotificationManager {
             trigger: nil
         )
 
-        UNUserNotificationCenter.current().add(request)
+        // BDW - Commenting this line to suppress notification from appearing on Looper's phone
+        //UNUserNotificationCenter.current().add(request)
     }
     
     static func sendMissedMealNotification(mealStart: Date, amountInGrams: Double, delay: TimeInterval? = nil) {
